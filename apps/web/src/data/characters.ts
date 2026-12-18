@@ -302,7 +302,7 @@ export const MORE_CONSONANTS: HangulCharacter[] = [
       ),
       ko: t(
         '첫소리에서는 소리가 없고, 받침에서는 "응" 소리가 나요.',
-        '목구멍 모양. 모음으로 시작하는 글자의 자리를 채워 줍니다.',
+        '목구멍 모양. 모음으로 시작하는 글자의 자리를 채워 줘요.',
       ),
     },
   }),
@@ -588,7 +588,7 @@ export const SYLLABLES_MORE: HangulCharacter[] = [
   syllable('사', { en: t('ㅅ + ㅏ'), ko: t('ㅅ + ㅏ') }),
   syllable('아', {
     en: t('ㅇ + ㅏ — read it as just "a"', 'ㅇ makes no sound here. It is holding the consonant seat open.'),
-    ko: t('ㅇ + ㅏ — 그냥 "아"로 읽어요.', 'ㅇ은 첫소리에서 소리가 없어요. 자리만 채웁니다.'),
+    ko: t('ㅇ + ㅏ — 그냥 "아"로 읽어요.', 'ㅇ은 첫소리에서 소리가 없어요. 자리만 채워요.'),
   }),
   syllable('자', { en: t('ㅈ + ㅏ'), ko: t('ㅈ + ㅏ') }),
   syllable('하', { en: t('ㅎ + ㅏ'), ko: t('ㅎ + ㅏ') }),

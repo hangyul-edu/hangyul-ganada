@@ -458,7 +458,7 @@
     "word_jeon": [
       "oldin",
       "Ovqatdan oldin qo'limni yuvaman.",
-      "Vaqt ma'nosida oldin. Yana bir necha so'z 전 deb yoziladi: 전쟁 — urush, qisqarganda 전; 전기 — elektr; menyudagi 전 esa sho'r quymoq. Fe'ldan oldin turganda bu vaqtga oidi — 먹기 전에, ovqatdan oldin."
+      "Vaqt ma'nosida oldin. Yana bir necha so'z 전 deb yoziladi: 전쟁 — urush, qisqarganda 전; 전기 — elektr; menyudagi 전 esa sho'r quymoq. Fe'lning -기 shaklidan keyin kelganda bu vaqtga oidi — 먹기 전에, ovqatdan oldin."
     ],
     "word_alda": [
       "bilmoq",
@@ -972,7 +972,7 @@
     "word_sipda": [
       "xohlamoq",
       "Men Koreyaga bormoqchiman.",
-      "Xohlamoq — lekin hech qachon yolg'iz turmaydi. Fe'lga 고 orqali qo'shiladi: 가고 싶어요 (borgim keladi), 먹고 싶어요 (yegim keladi). Narsa xohlaganda ham koreys tili fe'l ishlatadi: 커피를 마시고 싶어요 — kofe (ichgim) keladi. Uchinchi shaxs haqida 싶어하다 bo'ladi: 동생이 가고 싶어해요 — ukamning borgisi keladi."
+      "Xohlamoq — lekin hech qachon yolg'iz turmaydi. Fe'lga 고 orqali qo'shiladi: 가고 싶어요 (borgim keladi), 먹고 싶어요 (yegim keladi). Narsa xohlaganda ham koreys tili fe'l ishlatadi: 커피를 마시고 싶어요 — kofe (ichgim) keladi. Uchinchi shaxs haqida 싶어 하다 bo'ladi: 동생이 가고 싶어 해요 — ukamning borgisi keladi."
     ],
     "word_nyuseu": [
       "yangiliklar",
@@ -1522,7 +1522,7 @@
     "word_gomapda": [
       "minnatdor bo'lmoq",
       "Yordamingiz uchun rahmat.",
-      "Rahmat, kundalik ikki shaklning samimiyrog'i: do'stlar va yaqinlarga 고마워요, rasmiyroq — 고맙습니다. 감사합니다 xuddi shu ma'noda va notanishlar, xodimlar, kattalar bilan xavfsizroq tanlov. Ikkalasi ham muloyim shaklda ㅂ noto'g'ri: 고마워요, 고맙어요 emas."
+      "Rahmat, kundalik ikki shaklning samimiyrog'i: do'stlar va yaqinlarga 고마워요, rasmiyroq — 고맙습니다. 감사합니다 xuddi shu ma'noda va notanishlar, xodimlar, kattalar bilan xavfsizroq tanlov. 고맙다 ㅂ bo'yicha noto'g'ri, shuning uchun muloyim shakli 고마워요, 고맙어요 emas."
     ],
     "word_gyesan": [
       "hisob",
@@ -9814,7 +9814,7 @@
     "word_madi": [
       "so‘z",
       "Faqat bir og'izgina aytay.",
-      "Aytiladigan qisqa narsa — 한 마디만 할게요, bir og‘iz so‘z aytay. Xuddi shu ot bo‘g‘im yoki tugunni ham anglatadi: barmoq bo‘g‘imi, bambuk bo‘g‘imi, musiqadagi takt."
+      "Aytiladigan qisqa narsa — 한마디만 할게요, bir og‘iz so‘z aytay. Xuddi shu ot bo‘g‘im yoki tugunni ham anglatadi: barmoq bo‘g‘imi, bambuk bo‘g‘imi, musiqadagi takt."
     ],
     "word_butdeulda": [
       "ushlab turmoq",
@@ -10435,7 +10435,7 @@
     "word_ireuda": [
       "erta bo‘lmoq",
       "Hali erta.",
-      "Bu yozuvni uchta har xil fe’l bo‘lishadi: erta bo‘lmoq (아직 일러요), biror joyga yoki songa yetmoq (정상에 이르다) va kimnidir chaqmoq (선생님께 이르다). Bu kartochka birinchisini o‘rgatadi."
+      "Bu yozuvni uchta har xil so‘z bo‘lishadi: sifat «erta bo‘lmoq» (아직 일러요), biror joyga yoki songa yetmoq (정상에 이르다) va kimnidir chaqmoq (선생님께 이르다). Bu kartochka birinchisini o‘rgatadi."
     ],
     "word_jajil": [
       "fazilat",

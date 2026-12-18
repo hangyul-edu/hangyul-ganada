@@ -16,137 +16,137 @@
    },
    "locale_files": {
     "ar": {
-     "raw": 50493,
-     "gzip": 15400
+     "raw": 50501,
+     "gzip": 15411
     },
     "bn": {
-     "raw": 76204,
-     "gzip": 16140
+     "raw": 76227,
+     "gzip": 16154
     },
     "cs": {
-     "raw": 39094,
-     "gzip": 15528
+     "raw": 39117,
+     "gzip": 15531
     },
     "de": {
-     "raw": 41883,
-     "gzip": 15387
+     "raw": 41904,
+     "gzip": 15401
     },
     "el": {
-     "raw": 66192,
-     "gzip": 18038
+     "raw": 66220,
+     "gzip": 18045
     },
     "en": {
-     "raw": 40481,
+     "raw": 40480,
      "gzip": 14795
     },
     "es": {
-     "raw": 39555,
-     "gzip": 14668
+     "raw": 39575,
+     "gzip": 14673
     },
     "fil": {
-     "raw": 42495,
-     "gzip": 14537
+     "raw": 42519,
+     "gzip": 14553
     },
     "fr": {
-     "raw": 41914,
-     "gzip": 15061
+     "raw": 41924,
+     "gzip": 15066
     },
     "hi": {
-     "raw": 79870,
-     "gzip": 16795
+     "raw": 79894,
+     "gzip": 16804
     },
     "hu": {
-     "raw": 39422,
-     "gzip": 15249
+     "raw": 39442,
+     "gzip": 15259
     },
     "id": {
-     "raw": 40595,
-     "gzip": 13953
+     "raw": 40615,
+     "gzip": 13964
     },
     "it": {
-     "raw": 41580,
-     "gzip": 15086
+     "raw": 41591,
+     "gzip": 15087
     },
     "ja": {
-     "raw": 45281,
-     "gzip": 14283
+     "raw": 45293,
+     "gzip": 14294
     },
     "kk": {
-     "raw": 57920,
-     "gzip": 15932
+     "raw": 57974,
+     "gzip": 15948
     },
     "ko": {
-     "raw": 40670,
-     "gzip": 12498
+     "raw": 42434,
+     "gzip": 12812
     },
     "ky": {
-     "raw": 58054,
-     "gzip": 16018
+     "raw": 58104,
+     "gzip": 16036
     },
     "mn": {
-     "raw": 60658,
-     "gzip": 16142
+     "raw": 60691,
+     "gzip": 16163
     },
     "nl": {
-     "raw": 41273,
-     "gzip": 14869
+     "raw": 41285,
+     "gzip": 14877
     },
     "pl": {
-     "raw": 39778,
-     "gzip": 15468
+     "raw": 39793,
+     "gzip": 15474
     },
     "pt-BR": {
-     "raw": 39129,
-     "gzip": 14491
+     "raw": 39146,
+     "gzip": 14495
     },
     "ro": {
-     "raw": 40550,
-     "gzip": 15144
+     "raw": 40563,
+     "gzip": 15148
     },
     "ru": {
-     "raw": 59686,
-     "gzip": 17154
+     "raw": 59706,
+     "gzip": 17161
     },
     "sv": {
-     "raw": 40389,
-     "gzip": 14833
+     "raw": 40414,
+     "gzip": 14845
     },
     "ta": {
-     "raw": 101861,
-     "gzip": 17764
+     "raw": 101906,
+     "gzip": 17780
     },
     "te": {
-     "raw": 88670,
-     "gzip": 17449
+     "raw": 88697,
+     "gzip": 17459
     },
     "th": {
-     "raw": 72327,
-     "gzip": 15517
+     "raw": 72338,
+     "gzip": 15523
     },
     "tr": {
-     "raw": 39123,
-     "gzip": 14506
+     "raw": 39156,
+     "gzip": 14520
     },
     "uk": {
-     "raw": 58348,
-     "gzip": 17043
+     "raw": 58363,
+     "gzip": 17044
     },
     "uz": {
-     "raw": 39548,
-     "gzip": 14462
+     "raw": 39585,
+     "gzip": 14480
     },
     "vi": {
-     "raw": 45306,
-     "gzip": 14860
+     "raw": 45318,
+     "gzip": 14874
     },
     "zh-CN": {
-     "raw": 34140,
-     "gzip": 13614
+     "raw": 34149,
+     "gzip": 13624
     }
    },
-   "locale_gzip_min": 12498,
-   "locale_gzip_max": 18038,
-   "locale_gzip_mean": 15396
+   "locale_gzip_min": 12812,
+   "locale_gzip_max": 18045,
+   "locale_gzip_mean": 15416
   },
   {
    "band": 2,
@@ -217,8 +217,8 @@
      "gzip": 16432
     },
     "ko": {
-     "raw": 40647,
-     "gzip": 12186
+     "raw": 41135,
+     "gzip": 12307
     },
     "ky": {
      "raw": 63468,
@@ -285,9 +285,9 @@
      "gzip": 13884
     }
    },
-   "locale_gzip_min": 12186,
+   "locale_gzip_min": 12307,
    "locale_gzip_max": 19782,
-   "locale_gzip_mean": 16269
+   "locale_gzip_mean": 16273
   },
   {
    "band": 3,
@@ -358,8 +358,8 @@
      "gzip": 14899
     },
     "ko": {
-     "raw": 36302,
-     "gzip": 10629
+     "raw": 36337,
+     "gzip": 10646
     },
     "ky": {
      "raw": 59611,
@@ -426,7 +426,7 @@
      "gzip": 12717
     }
    },
-   "locale_gzip_min": 10629,
+   "locale_gzip_min": 10646,
    "locale_gzip_max": 19326,
    "locale_gzip_mean": 15024
   },
@@ -439,137 +439,137 @@
    },
    "locale_files": {
     "ar": {
-     "raw": 56656,
-     "gzip": 16614
+     "raw": 56668,
+     "gzip": 16626
     },
     "bn": {
-     "raw": 100196,
-     "gzip": 19003
+     "raw": 100209,
+     "gzip": 19009
     },
     "cs": {
-     "raw": 45050,
-     "gzip": 17097
+     "raw": 45072,
+     "gzip": 17110
     },
     "de": {
-     "raw": 47408,
-     "gzip": 15918
+     "raw": 47427,
+     "gzip": 15932
     },
     "el": {
-     "raw": 76316,
-     "gzip": 20600
+     "raw": 76334,
+     "gzip": 20611
     },
     "en": {
-     "raw": 46900,
-     "gzip": 16080
+     "raw": 46913,
+     "gzip": 16085
     },
     "es": {
-     "raw": 43048,
-     "gzip": 15145
+     "raw": 43065,
+     "gzip": 15154
     },
     "fil": {
-     "raw": 49369,
-     "gzip": 16286
+     "raw": 49379,
+     "gzip": 16293
     },
     "fr": {
-     "raw": 46891,
-     "gzip": 15762
+     "raw": 46905,
+     "gzip": 15771
     },
     "hi": {
-     "raw": 97043,
-     "gzip": 19457
+     "raw": 97049,
+     "gzip": 19463
     },
     "hu": {
-     "raw": 45959,
-     "gzip": 16456
+     "raw": 45979,
+     "gzip": 16467
     },
     "id": {
-     "raw": 44691,
-     "gzip": 14287
+     "raw": 44695,
+     "gzip": 14289
     },
     "it": {
-     "raw": 49657,
-     "gzip": 17021
+     "raw": 49673,
+     "gzip": 17030
     },
     "ja": {
-     "raw": 48191,
-     "gzip": 14299
+     "raw": 48202,
+     "gzip": 14306
     },
     "kk": {
-     "raw": 60069,
-     "gzip": 15342
+     "raw": 60080,
+     "gzip": 15353
     },
     "ko": {
-     "raw": 37922,
-     "gzip": 11097
+     "raw": 38121,
+     "gzip": 11182
     },
     "ky": {
-     "raw": 61668,
-     "gzip": 15547
+     "raw": 61687,
+     "gzip": 15554
     },
     "mn": {
-     "raw": 62778,
-     "gzip": 15491
+     "raw": 62794,
+     "gzip": 15500
     },
     "nl": {
-     "raw": 45091,
-     "gzip": 14954
+     "raw": 45118,
+     "gzip": 14971
     },
     "pl": {
-     "raw": 43607,
-     "gzip": 15409
+     "raw": 43620,
+     "gzip": 15420
     },
     "pt-BR": {
-     "raw": 41950,
-     "gzip": 14700
+     "raw": 41966,
+     "gzip": 14711
     },
     "ro": {
-     "raw": 44213,
-     "gzip": 15219
+     "raw": 44231,
+     "gzip": 15229
     },
     "ru": {
-     "raw": 75650,
-     "gzip": 20399
+     "raw": 75674,
+     "gzip": 20401
     },
     "sv": {
-     "raw": 42451,
-     "gzip": 14640
+     "raw": 42466,
+     "gzip": 14656
     },
     "ta": {
-     "raw": 103250,
-     "gzip": 16810
+     "raw": 103254,
+     "gzip": 16826
     },
     "te": {
-     "raw": 92371,
-     "gzip": 16966
+     "raw": 92390,
+     "gzip": 16980
     },
     "th": {
-     "raw": 78227,
-     "gzip": 16071
+     "raw": 78242,
+     "gzip": 16073
     },
     "tr": {
-     "raw": 41288,
-     "gzip": 14048
+     "raw": 41305,
+     "gzip": 14052
     },
     "uk": {
-     "raw": 64434,
-     "gzip": 17127
+     "raw": 64452,
+     "gzip": 17134
     },
     "uz": {
-     "raw": 42026,
-     "gzip": 13820
+     "raw": 42035,
+     "gzip": 13827
     },
     "vi": {
-     "raw": 49175,
-     "gzip": 15035
+     "raw": 49177,
+     "gzip": 15036
     },
     "zh-CN": {
-     "raw": 35190,
-     "gzip": 13416
+     "raw": 35201,
+     "gzip": 13417
     }
    },
-   "locale_gzip_min": 11097,
-   "locale_gzip_max": 20600,
-   "locale_gzip_mean": 15941
+   "locale_gzip_min": 11182,
+   "locale_gzip_max": 20611,
+   "locale_gzip_mean": 15952
   },
   {
    "band": 5,
@@ -640,8 +640,8 @@
      "gzip": 16046
     },
     "ko": {
-     "raw": 40464,
-     "gzip": 11784
+     "raw": 40527,
+     "gzip": 11772
     },
     "ky": {
      "raw": 68929,
@@ -708,7 +708,7 @@
      "gzip": 14499
     }
    },
-   "locale_gzip_min": 11784,
+   "locale_gzip_min": 11772,
    "locale_gzip_max": 22192,
    "locale_gzip_mean": 17263
   },
@@ -781,8 +781,8 @@
      "gzip": 1982
     },
     "ko": {
-     "raw": 3435,
-     "gzip": 1371
+     "raw": 3453,
+     "gzip": 1380
     },
     "ky": {
      "raw": 6265,
@@ -849,7 +849,7 @@
      "gzip": 1692
     }
    },
-   "locale_gzip_min": 1371,
+   "locale_gzip_min": 1380,
    "locale_gzip_max": 2636,
    "locale_gzip_mean": 1984
   }
@@ -857,19 +857,19 @@
  "first_render": {
   "tables_gzip": 1681,
   "band1_words_gzip": 42086,
-  "band1_locale_gzip_max": 18038,
-  "total_gzip_worst_locale": 61805,
+  "band1_locale_gzip_max": 18045,
+  "total_gzip_worst_locale": 61812,
   "line_kb": 120,
   "within_line": true
  },
  "totals": {
   "corpus_files": 200,
   "corpus_words_gzip": 289542,
-  "corpus_all_locales_gzip": 2620054,
+  "corpus_all_locales_gzip": 2621157,
   "per_word": {
    "words_gzip": 74.9,
    "one_locale_gzip": 21.2,
-   "all_locales_gzip": 678.1
+   "all_locales_gzip": 678.4
   },
   "audio": {
    "bytes": 85839917,
@@ -892,20 +892,20 @@
   "target_words": 10000,
   "factor": 2.588,
   "corpus_words_gzip": 749332,
-  "corpus_one_locale_gzip": 211896,
-  "corpus_all_locales_gzip": 6780678,
+  "corpus_one_locale_gzip": 211985,
+  "corpus_all_locales_gzip": 6783533,
   "audio_bytes": 222152994,
   "audio_files": 40965,
   "level_test_bank_gzip": 420738,
-  "first_render_gzip": 61805,
+  "first_render_gzip": 61812,
   "note": "Linear in words for the corpus, audio and bank. The first-render figure is band 1 and does not grow with the corpus; it grows only if the generator enlarges band 1."
  },
  "kb": {
   "first_render_worst_locale": 60.4,
   "corpus_words": 282.8,
-  "corpus_all_locales": 2558.6,
+  "corpus_all_locales": 2559.7,
   "audio_mb": 81.9,
   "projected_audio_mb": 211.9,
-  "projected_corpus_all_locales": 6621.8
+  "projected_corpus_all_locales": 6624.5
  }
 }

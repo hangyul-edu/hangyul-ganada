@@ -458,7 +458,7 @@
     "word_jeon": [
       "önce",
       "Yemekten önce ellerimi yıkarım.",
-      "Zaman olarak önce. Başka birkaç sözcük de 전 yazılır: 전쟁 savaştır ve 전 diye kısalır, 전기 elektriktir, menüdeki 전 ise tuzlu bir gözlemedir. Fiilden önce geldiğinde zaman anlamlısıdır — 먹기 전에, yemekten önce."
+      "Zaman olarak önce. Başka birkaç sözcük de 전 yazılır: 전쟁 savaştır ve 전 diye kısalır, 전기 elektriktir, menüdeki 전 ise tuzlu bir gözlemedir. -기 almış bir fiilden sonra geldiğinde zaman anlamlısıdır — 먹기 전에, yemekten önce."
     ],
     "word_alda": [
       "bilmek",
@@ -972,7 +972,7 @@
     "word_sipda": [
       "istemek",
       "Kore'ye gitmek istiyorum.",
-      "İstemek (bir şey yapmayı) — ama asla tek başına durmaz. Fiile 고 ile bağlanır: 가고 싶어요 (gitmek istiyorum), 먹고 싶어요 (yemek istiyorum). Bir şey istenirken de Korece yine fiil kullanır: 커피를 마시고 싶어요, kahve (içmek) istiyorum. Üçüncü kişi için 싶어하다 olur: 동생이 가고 싶어해요, küçük kardeşim gitmek istiyor."
+      "İstemek (bir şey yapmayı) — ama asla tek başına durmaz. Fiile 고 ile bağlanır: 가고 싶어요 (gitmek istiyorum), 먹고 싶어요 (yemek istiyorum). Bir şey istenirken de Korece yine fiil kullanır: 커피를 마시고 싶어요, kahve (içmek) istiyorum. Üçüncü kişi için 싶어 하다 olur: 동생이 가고 싶어 해요, küçük kardeşim gitmek istiyor."
     ],
     "word_nyuseu": [
       "haberler",
@@ -1522,7 +1522,7 @@
     "word_gomapda": [
       "minnettar olmak",
       "Yardımınız için teşekkürler.",
-      "Teşekkürler, iki günlük biçimden daha sıcak olanı: arkadaşlara ve samimi olduklarına 고마워요, daha resmî olarak 고맙습니다. 감사합니다 aynı anlama gelir ve yabancılar, çalışanlar ve büyüklerle daha güvenli seçimdir. İkisi de kibar biçimde ㅂ düzensizdir: 고맙어요 değil, 고마워요."
+      "Teşekkürler, iki günlük biçimden daha sıcak olanı: arkadaşlara ve samimi olduklarına 고마워요, daha resmî olarak 고맙습니다. 감사합니다 aynı anlama gelir ve yabancılar, çalışanlar ve büyüklerle daha güvenli seçimdir. 고맙다 ㅂ düzensizdir, bu yüzden kibar biçimi 고맙어요 değil, 고마워요'dur."
     ],
     "word_gyesan": [
       "hesap",
@@ -9814,7 +9814,7 @@
     "word_madi": [
       "söz",
       "Sadece bir söz söyleyeceğim.",
-      "Söylenen kısa bir şey — 한 마디만 할게요, sadece bir söz söyleyeyim. Aynı isim bir eklem ya da boğum da demektir: parmak boğumu, bambu boğumu, müzikte bir ölçü."
+      "Söylenen kısa bir şey — 한마디만 할게요, sadece bir söz söyleyeyim. Aynı isim bir eklem ya da boğum da demektir: parmak boğumu, bambu boğumu, müzikte bir ölçü."
     ],
     "word_butdeulda": [
       "tutmak",
@@ -10435,7 +10435,7 @@
     "word_ireuda": [
       "erken olmak",
       "Henüz erken bir saat.",
-      "Aynı yazımı paylaşan üç ayrı fiil vardır: erken olmak (아직 일러요), bir yere ya da bir sayıya varmak (정상에 이르다) ve birini şikâyet etmek (선생님께 이르다). Bu kart birincisini öğretiyor."
+      "Aynı yazımı paylaşan üç ayrı sözcük vardır: sıfat olarak erken olmak (아직 일러요), bir yere ya da bir sayıya varmak (정상에 이르다) ve birini şikâyet etmek (선생님께 이르다). Bu kart birincisini öğretiyor."
     ],
     "word_jajil": [
       "nitelik",
