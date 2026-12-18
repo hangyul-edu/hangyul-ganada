@@ -84,9 +84,16 @@ export function LettersPage() {
                   </h2>
                   <p className={styles.unitGoal}>{t(`learning:units.unit-${unit.index}.goal`)}</p>
                 </div>
-                <span className={`${styles.unitCount} hg-numeric`}>
-                  {format.fraction(progress.done, progress.total)}
-                </span>
+                {/*
+                  The unit's count only where it adds up more than one card.
+                  On a one-lesson unit it is the card's own count again, a line
+                  above it — 0/6 beside the heading and 0/6 under the bar.
+                */}
+                {lessons.length > 1 && (
+                  <span className={`${styles.unitCount} hg-numeric`}>
+                    {format.fraction(progress.done, progress.total)}
+                  </span>
+                )}
               </header>
 
               <ul className={styles.list}>

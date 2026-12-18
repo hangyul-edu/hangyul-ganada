@@ -106,3 +106,24 @@
   white-space: normal;
   text-wrap: balance;
 }
+
+/*
+ * Measuring state and the stacked layout — see `useStackWhenLabelsWrap`.
+ *
+ * Measuring: each answer at its unwrapped label width. Stacked: one answer per
+ * line, full width, so a label that would have folded into two ragged lines
+ * beside its partner reads on one.
+ */
+.answers[data-measuring] > * {
+  flex: none;
+  width: max-content;
+  max-width: none;
+}
+
+.answers[data-measuring] button {
+  white-space: nowrap;
+}
+
+.answers[data-stacked] > * {
+  flex-basis: 100%;
+}

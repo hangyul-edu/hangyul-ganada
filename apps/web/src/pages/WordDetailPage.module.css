@@ -124,13 +124,18 @@
 /*
  * The word inside its sentence.
  *
- * A weight change and a soft tint, not a colour: colouring a third of the
- * sentence orange makes the sentence about the colour.
+ * The same highlighter band as the word session (`WordIntro.module.css`
+ * `.target`), so a learner who met 엄마 underlined in today's words finds it
+ * marked the same way here. This page had its own treatment — a tinted box
+ * with 2 px of padding — and the padding pushed the particle away: 엄마가
+ * read as 엄마 가, a spacing error in the sentence that shows the particle
+ * attaching to the noun. A background band moves no text.
  */
 .target {
-  background: var(--hg-surface-warm);
-  border-radius: var(--hg-radius-xs);
-  padding: 0 2px;
+  background-image: linear-gradient(var(--hg-primary-subtle), var(--hg-primary-subtle));
+  background-repeat: no-repeat;
+  background-size: 100% 0.3em;
+  background-position: 0 88%;
 }
 
 .spoken {

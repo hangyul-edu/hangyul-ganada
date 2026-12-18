@@ -50,7 +50,10 @@
 
 .statProgress {
   padding-top: var(--hg-space-3);
-  border-top: 1px solid var(--hg-orange-100);
+  /* A tint of the primary rather than the raw orange-100 ramp step, which is
+     the same pale yellow in both themes and drew a bright line across the
+     dark card. */
+  border-top: 1px solid color-mix(in srgb, var(--hg-primary) 20%, transparent);
 }
 
 /* --- sections --- */
@@ -272,7 +275,8 @@
 
 .toggleRow {
   border-radius: var(--hg-radius-md);
-  background: var(--hg-surface-warm);
+  background: var(--hg-surface);
+  box-shadow: inset 0 0 0 1px var(--hg-border);
 }
 
 .toggleLabel {
@@ -529,7 +533,11 @@
   gap: var(--hg-space-3);
   padding: var(--hg-space-3) var(--hg-space-4);
   border-radius: var(--hg-radius-md);
-  background: var(--hg-bg-muted);
+  /* The same surface as the language row above it: white with a hairline.
+     These were grey slabs, the toggles below them peach and the language row
+     white — three treatments for one kind of row on one screen. */
+  background: var(--hg-surface);
+  box-shadow: inset 0 0 0 1px var(--hg-border);
   color: var(--hg-text-tertiary);
 }
 
@@ -540,7 +548,7 @@
   height: 34px;
   flex: none;
   border-radius: var(--hg-radius-sm);
-  background: var(--hg-surface);
+  background: var(--hg-bg-muted);
   color: var(--hg-text-secondary);
 }
 
@@ -595,6 +603,16 @@
 }
 
 /*
+ * A setting that follows another block in the same group gets a full step of
+ * air above it. With only the group's 12 px gap, "Daily letter goal" sat as
+ * close to the Level row above it as to its own chips below, and read as a
+ * caption of the wrong thing.
+ */
+.group > :not(.groupTitle) + .section {
+  margin-top: var(--hg-space-3);
+}
+
+/*
  * The group heading starts on the same axis as everything under it.
  *
  * It carried `padding-inline-start: var(--hg-space-1)`, so its *box* began at
@@ -626,6 +644,19 @@
      of a settings group is 3.39:1, and this is the one destructive control in
      the product. */
   color: var(--hg-negative-text);
+}
+
+/*
+ * The backup and reset buttons size to their label, and `Button` keeps a label
+ * on one line. In a settings column that is only safe while the label is
+ * shorter than the column: "Clear learning progress" in Tamil or German is
+ * not, and the button ran past the screen edge. Wrap inside the column instead.
+ */
+.dataReset,
+.backupActions > button {
+  max-width: 100%;
+  white-space: normal;
+  text-wrap: balance;
 }
 
 /* --- appearance --- */

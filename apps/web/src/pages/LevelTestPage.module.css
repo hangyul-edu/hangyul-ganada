@@ -50,7 +50,9 @@
 .introTitle {
   font-size: var(--hg-text-heading);
   font-weight: var(--hg-weight-bold);
-  color: var(--hg-primary-text);
+  /* Ink, not orange: orange is the product's colour for the action and for
+     numerals, and the one action on this screen is the button below. */
+  color: var(--hg-text);
   line-height: var(--hg-leading-tight);
 }
 
@@ -75,10 +77,20 @@
   gap: var(--hg-space-3);
 }
 
+/*
+ * What it costs, as a single quiet badge under the sentence. Centred with the
+ * rest of the block: left-aligned lines floating in the middle of an otherwise
+ * empty screen read as a page that had lost its layout.
+ */
 .introFacts {
-  font-size: var(--hg-text-body);
+  align-self: center;
+  margin-block: var(--hg-space-1);
+  padding: var(--hg-space-1) var(--hg-space-3);
+  border-radius: var(--hg-radius-pill);
+  background: var(--hg-surface-warm);
+  font-size: var(--hg-text-body-sm);
   font-weight: var(--hg-weight-semibold);
-  color: var(--hg-text);
+  color: var(--hg-primary-text);
   font-variant-numeric: tabular-nums;
 }
 

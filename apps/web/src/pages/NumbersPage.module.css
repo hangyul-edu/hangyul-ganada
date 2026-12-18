@@ -24,8 +24,11 @@
   display: flex;
   flex-direction: column;
   gap: var(--hg-space-4);
-  padding: var(--hg-space-4);
-  padding-bottom: var(--hg-space-6);
+  /* The page gutter is the product's, not this screen's: Home, Letters and
+     Words all start at --hg-space-5, and a 16 px gutter on the one screen
+     reached from Letters read as a different app. The rail inside the cards
+     is unchanged, so headings and card text still share one left edge. */
+  padding: var(--hg-space-2) var(--hg-space-5) var(--hg-space-6);
 }
 
 .summary {
@@ -45,7 +48,7 @@
   margin: 0;
   color: var(--hg-text);
   font-size: var(--hg-text-body);
-  font-weight: var(--hg-weight-medium);
+  font-weight: var(--hg-weight-bold);
   text-wrap: pretty;
 }
 
@@ -225,13 +228,19 @@
   gap: var(--hg-space-2);
   margin: 0;
   color: var(--hg-text);
-  font-size: var(--hg-text-title);
-  font-weight: var(--hg-weight-semibold);
+  font-size: var(--hg-text-body-lg);
+  font-weight: var(--hg-weight-bold);
   text-wrap: balance;
   /* A word wider than the column breaks rather than pushing the page sideways. */
   overflow-wrap: anywhere;
 }
 
+/*
+ * The same numbered marker as a Letters unit (`LettersPage.module.css`
+ * `.unitIndex`): a filled orange circle with a white numeral. This screen had
+ * a pale variant of its own, so the two halves of the Letters tab numbered
+ * their sections in two different ways.
+ */
 .moduleIndex {
   display: inline-flex;
   flex: none;
@@ -239,10 +248,12 @@
   justify-content: center;
   width: 24px;
   height: 24px;
-  border-radius: 999px;
-  background: var(--hg-primary-subtle);
-  color: var(--hg-primary-text);
-  font-size: var(--hg-text-caption);
+  margin-top: 2px;
+  border-radius: var(--hg-radius-pill);
+  background: var(--hg-primary);
+  color: var(--hg-text-on-primary);
+  font-size: var(--hg-text-micro);
+  font-weight: var(--hg-weight-bold);
 }
 
 .moduleGoal,
@@ -344,10 +355,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: var(--hg-size-hit-target);
+  /* The product's primary CTA shape (`Button` lg): 12 px corners, not a pill,
+     matching Start on Home and on Words. */
+  min-height: var(--hg-size-control-lg);
   margin-top: var(--hg-space-3);
   padding: var(--hg-space-3) var(--hg-space-5);
-  border-radius: var(--hg-radius-pill);
+  border-radius: var(--hg-radius-md);
   background: var(--hg-primary);
   color: var(--hg-text-on-primary);
   font-size: var(--hg-text-body);

@@ -586,22 +586,24 @@ export function LevelTestPage() {
             that is what is here: thirty questions, eight minutes, permission not
             to know, and what the result will be used for.
           */}
-          <h2 className={styles.introTitle}>{t('levelTest:intro.title')}</h2>
-          <p className={styles.introBody}>{t('levelTest:intro.body')}</p>
-          <p className={styles.introFacts}>
-            {t('levelTest:intro.shape', {
-              min: MIN_ITEM_COUNT,
-              max: MAX_ITEM_COUNT,
-              minutes: TIME_LIMIT_MS / 60000,
-            })}
-          </p>
-          <p className={styles.introNote}>{t('levelTest:intro.unsure')}</p>
-          <p className={styles.introNote}>{t('levelTest:intro.usedFor')}</p>
-          {state.settings.level_test && (
-            <p className={styles.previous}>
-              {t('levelTest:intro.previous', { level: state.settings.level_test.level })}
+          <div className={styles.intro}>
+            <h2 className={styles.introTitle}>{t('levelTest:intro.title')}</h2>
+            <p className={styles.introBody}>{t('levelTest:intro.body')}</p>
+            <p className={styles.introFacts}>
+              {t('levelTest:intro.shape', {
+                min: MIN_ITEM_COUNT,
+                max: MAX_ITEM_COUNT,
+                minutes: TIME_LIMIT_MS / 60000,
+              })}
             </p>
-          )}
+            <p className={styles.introNote}>{t('levelTest:intro.unsure')}</p>
+            <p className={styles.introNote}>{t('levelTest:intro.usedFor')}</p>
+            {state.settings.level_test && (
+              <p className={styles.previous}>
+                {t('levelTest:intro.previous', { level: state.settings.level_test.level })}
+              </p>
+            )}
+          </div>
           <Button size="lg" fullWidth onClick={() => setStarted(true)} data-testid="level-start">
             {state.settings.level_test ? t('levelTest:intro.retake') : t('levelTest:intro.start')}
           </Button>

@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef, useState, type RefObject } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { Button } from './Button';
@@ -65,6 +66,8 @@ export function ConfirmDialog({
   cancelTestId,
 }: ConfirmDialogProps) {
   const { t } = useTranslation('common');
+  const answersRef = useRef<HTMLDivElement>(null);
+  const stacked = useStackWhenLabelsWrap(answersRef, open, confirmLabel, cancelLabel);
   return (
     <Modal
       open={open}
@@ -83,7 +86,7 @@ export function ConfirmDialog({
           stacked at every width in the product — including 430 px with two
           one-word labels. The row sizes them now; see the stylesheet.
         */
-        <div className={styles.answers}>
+        <div ref={answersRef} className={styles.answers} data-stacked={stacked || undefined}>
           <Button variant="neutral" onClick={onCancel} data-testid={cancelTestId}>
             {cancelLabel}
           </Button>
@@ -101,4 +104,58 @@ export function ConfirmDialog({
       <span className="hg-sr-only">{t('a11y.confirmationRequired')}</span>
     </Modal>
   );
+}
+
+/**
+ * Whether either answer would wrap if the two shared a line.
+ *
+ * ## Why this is measured and not left to flex-wrap
+ *
+ * The flex row in the stylesheet wraps a button onto its own line only when
+ * the button cannot shrink below half the row — and a button's minimum is
+ * its longest *unbreakable* run. Korean (and Japanese, Chinese, Thai) may break
+ * between any two syllables, so that minimum is one syllable wide: both
+ * answers always fit side by side, each folded into two ragged lines —
+ * "레벨 1부터 / 시작하기" beside "레벨 테스트 / 하기" on the placement prompt.
+ *
+ * The question that decides the layout is whether a label fits on *one* line
+ * in half the row, and only the label's unwrapped width answers it. So the
+ * row is put briefly into a measuring state (every button `max-content`,
+ * `nowrap`), read, and restored inside one layout effect — before paint, so
+ * the measuring state is never seen. The row's own width does not depend on
+ * the answer, which is what keeps this from oscillating.
+ */
+function useStackWhenLabelsWrap(
+  ref: RefObject<HTMLDivElement | null>,
+  open: boolean,
+  ...labels: string[]
+): boolean {
+  const [stacked, setStacked] = useState(false);
+  const key = labels.join('\u0000');
+  useLayoutEffect(() => {
+    const row = ref.current;
+    if (!open || !row) return;
+    const measure = () => {
+      row.dataset.measuring = 'true';
+      const widths = Array.from(row.children, (child) => child.getBoundingClientRect().width);
+      delete row.dataset.measuring;
+      const gap = Number.parseFloat(getComputedStyle(row).columnGap) || 0;
+      const half = (row.clientWidth - gap) / 2;
+      // A row with no width is not laid out (jsdom, a hidden tab): say nothing.
+      if (half <= 0) return;
+      setStacked(widths.some((width) => width > half + 0.5));
+    };
+    measure();
+    let cancelled = false;
+    void document.fonts?.ready.then(() => {
+      if (!cancelled) measure();
+    });
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(row);
+    return () => {
+      cancelled = true;
+      observer?.disconnect();
+    };
+  }, [ref, open, key]);
+  return stacked;
 }
