@@ -38,7 +38,7 @@
   "totals": {
     "families": 14,
     "items": 442970,
-    "fields": 1115988,
+    "fields": 1123962,
     "composedSentences": 4736,
     "findings": 0,
     "blocked": 0,
@@ -1305,12 +1305,12 @@
     },
     "audio-transcripts": {
       "items": 7974,
-      "fields": 7974,
+      "fields": 15948,
       "findings": 0,
       "byLocale": {
         "ko": {
           "items": 7974,
-          "fields": 7974,
+          "fields": 15948,
           "findings": 0
         }
       }
@@ -1433,7 +1433,7 @@
     },
     "ko": {
       "itemsScanned": 70412,
-      "fieldsScanned": 178694,
+      "fieldsScanned": 186668,
       "findings": 0,
       "findingsByCategory": {}
     },

@@ -1,6 +1,6 @@
 {
- "version": "20260916-3f5cf56d",
- "generated_at": "2026-09-16T02:47:26+00:00",
+ "version": "20261218-b40cdcae",
+ "generated_at": "2026-12-18T15:35:02+00:00",
  "provider": {
   "id": "microsoft-edge-tts",
   "female_voice": "ko-KR-SunHiNeural",
@@ -16919,6 +16919,21 @@
     "src": "audio/sentences/male/ex_ba85d568c74420c8fcace0bc1bc558c5b4c6942e.mp3",
     "duration_ms": 1704,
     "bytes": 7053
+   }
+  },
+  {
+   "id": "ex_ba8720b9c8b51420b098b234c5b4c6942e",
+   "text": "몇 마디 나눴어요.",
+   "kind": "sentence",
+   "female": {
+    "src": "audio/sentences/female/ex_ba8720b9c8b51420b098b234c5b4c6942e.mp3",
+    "duration_ms": 1512,
+    "bytes": 6285
+   },
+   "male": {
+    "src": "audio/sentences/male/ex_ba8720b9c8b51420b098b234c5b4c6942e.mp3",
+    "duration_ms": 1368,
+    "bytes": 5709
    }
   },
   {
@@ -56444,21 +56459,6 @@
     "src": "audio/sentences/male/ex_d55c20ac78c74c20c55ec73cb85c20b2e4ac00c130c5b4c6942e.mp3",
     "duration_ms": 2208,
     "bytes": 9069
-   }
-  },
-  {
-   "id": "ex_d55c20b9c8b514b9cc20d560ac8cc6942e",
-   "text": "한 마디만 할게요.",
-   "kind": "sentence",
-   "female": {
-    "src": "audio/sentences/female/ex_d55c20b9c8b514b9cc20d560ac8cc6942e.mp3",
-    "duration_ms": 1416,
-    "bytes": 5901
-   },
-   "male": {
-    "src": "audio/sentences/male/ex_d55c20b9c8b514b9cc20d560ac8cc6942e.mp3",
-    "duration_ms": 1344,
-    "bytes": 5613
    }
   },
   {

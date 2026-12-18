@@ -94,7 +94,7 @@ Telugu font; `strokeMarkers.test.ts` and `wordNavigation.test.tsx` time out at
 | C-10 | 이르다, **32 locales** | "Three different **verbs**" — the taught sense (to be early) is an adjective | "three different words", the first named as an adjective |
 | C-11 | 전, **32 locales** | "**before** a verb — 먹기 전에" — 전 follows the verb | "after a verb in -기" |
 | C-12 | 싶다, all locales | 싶어하다 / 가고 싶어해요 — `-어 하다` after a phrase is written apart (한글 맞춤법 제47항 해설) | 싶어 하다 / 가고 싶어 해요 |
-| C-13 | 마디 notes, all locales | Cited the example as "한 마디만 할게요" — 한마디 (짧은 말) is one word in 표준국어대사전 | Notes cite "한마디만 할게요". **The example sentence itself is not changed yet** — see Still open |
+| C-13 | 마디 example and notes, 32 locales | "한 마디만 할게요." — 한마디 (짧은 말) is one word in 표준국어대사전, and respaced it duplicates the example of the separate word 한마디 (the `duplicate-example` gates caught that) | New example "몇 마디 나눴어요.", where 마디 counts speech on its own, as the note teaches; example translation and the note's quoted example rewritten in every locale; recorded in both voices with the shipping provider (edge-tts, SunHi / InJoon, 0.82×) — the one new clip in the run, and the old one pruned |
 | C-14 | 일 (ko) | "일요일과 삼 일처럼 날을 세는 말" — 일요일 does not count days | "삼 일, 십오 일처럼 날수나 날짜를 세는 말" |
 | C-15 | 모순 (ko) | "무엇도 뚫지 못하는 방패" says the shield pierces nothing | "어떤 것으로도 뚫을 수 없는 방패" |
 | C-16 | 설상가상 (ko) | "서리가 더한다" (transitive verb with no object) | "서리가 더해진다" |
@@ -131,12 +131,5 @@ the pack is byte-identical to a fresh build.
 
 ### Still open
 
-- **마디's example sentence** is still "한 마디만 할게요." Respacing it to "한마디만
-  할게요." is not the fix: that is the example of the separate word 한마디 (the
-  `duplicate-example` gates caught it), and it teaches the compound, not 마디. The
-  right example counts speech with 마디 on its own — "몇 마디 나눴어요." — which needs
-  a new recording (both voices, `audio:build`, an online TTS call) and a new
-  example translation in 32 locales. Held for the owner's go-ahead.
-
-- The 93 non-Korean sentence fixes in C-09–C-11 and the restored Joyce sentence
-  are model translations; native review pending, as for I-230.
+- The 93 non-Korean sentence fixes in C-09–C-11, the 마디 example translations
+  and notes (C-13), and the restored Joyce sentence are model translations; native review pending, as for I-230.
