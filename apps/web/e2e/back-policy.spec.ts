@@ -160,13 +160,9 @@ test.describe('back from Home', () => {
 
 test.describe('back from a bottom-tab root', () => {
   for (const tab of ['/letters', '/words', '/review', '/me']) {
-    test(`${tab} goes straight Home, by chevron and by hardware key`, async ({ page }) => {
+    test(`${tab} draws no chevron, and the hardware key goes straight Home`, async ({ page }) => {
       await openApp(page, tab);
-      await expect(chevron(page)).toHaveCount(1);
-      await chevron(page).click();
-      await expectAt(page, '/');
-
-      await openApp(page, tab);
+      await expect(chevron(page)).toHaveCount(0);
       await hardwareBack(page);
       await expectAt(page, '/');
     });
@@ -175,7 +171,7 @@ test.describe('back from a bottom-tab root', () => {
   test('leaves no ping-pong entry behind: Home then Back offers the exit', async ({ page }) => {
     await openApp(page, '/');
     await tab(page, 'letters').click();
-    await chevron(page).click();
+    await hardwareBack(page);
     await expectAt(page, '/');
 
     await hardwareBack(page);

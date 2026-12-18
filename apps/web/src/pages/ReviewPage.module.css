@@ -22,12 +22,18 @@
 }
 
 /*
- * Nothing to review is the *good* state — it means the learner has not got
- * anything wrong — so it is centred and calm rather than stranded at the top
- * with the rest of the screen left blank.
+ * Nothing to review is the *good* state, and it starts where every other tab's
+ * content starts: directly under the title.
+ *
+ * It used to be centred in the leftover height. Under a centred, chevron-led
+ * header that read as calm; under the large left-aligned title the tab roots
+ * now share, it left a 240 px hole between the screen's name and the only
+ * thing on it, and the two links below floated free of both. Top-aligned, the
+ * card and its links read as one block that belongs to the heading — the same
+ * composition as Learning activity's empty state.
  */
 .bodyEmpty {
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .intro {

@@ -182,9 +182,21 @@ export function ruleFor(pathname: string): RouteRule {
   return ROUTES[ROUTES.length - 1]!;
 }
 
-/** Whether this route draws a back control in its top-left. Home does not. */
+/**
+ * Whether this route draws a back control in its top-left.
+ *
+ * Home does not, and neither do the four other tab roots. The bottom bar is a
+ * switch, not a trail (see above): Letters, Words, Review and My Learning are
+ * siblings of Home, each one tap away in a bar that is always on screen, so a
+ * chevron on them pointed *backwards* at a sibling and read as a stack that was
+ * not there. They carry a large left-aligned title instead, as a tab root does
+ * on both platforms. The phone's own Back is unchanged — `resolveBack` still
+ * sends a tab root Home — because that is the platform's gesture, not a
+ * painted control.
+ */
 export function drawsBackControl(pathname: string): boolean {
-  return ruleFor(pathname).kind !== 'home';
+  const { kind } = ruleFor(pathname);
+  return kind !== 'home' && kind !== 'tabRoot';
 }
 
 /**

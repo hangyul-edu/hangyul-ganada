@@ -79,9 +79,10 @@ describe('the route inventory', () => {
 });
 
 describe('the back control', () => {
-  it('is drawn on every route except Home', () => {
+  it('is drawn on every route except Home and the tab roots', () => {
+    const roots = new Set(['/', '/letters', '/words', '/review', '/me']);
     for (const [path, sample] of Object.entries(SAMPLES)) {
-      expect(drawsBackControl(sample), path).toBe(path !== '/');
+      expect(drawsBackControl(sample), path).toBe(!roots.has(path));
     }
   });
 });

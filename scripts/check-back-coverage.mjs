@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Every route a learner navigates *to* draws one back control, in the same
- * corner, that actually works — and Home draws none.
+ * corner, that actually works — and Home and the four other tab roots draw none.
  *
  *   npm run back:coverage            render every route and report
  *   npm run back:coverage -- --check the same; exit non-zero on a finding
@@ -75,6 +75,12 @@ const fail = (what) => findings.push(what);
 
 /** The one route with no back control. Everything else has exactly one. */
 const HOME = '/';
+/**
+ * The four other bottom-tab roots. Like Home they draw none: they are siblings
+ * in an always-visible tab bar, not screens stacked on Home, so a chevron on
+ * them described a trail that does not exist. See `drawsBackControl`.
+ */
+const TAB_ROOTS = new Set(['/letters', '/words', '/review', '/me']);
 
 // --- the route inventory, read out of the router -----------------------------
 
@@ -261,6 +267,13 @@ for (const { path, dev } of routes) {
     continue;
   }
 
+  if (TAB_ROOTS.has(path)) {
+    if (seen.count > 0) {
+      fail(`${path}: a tab root draws ${seen.count} back control(s); it must draw none — the tab bar is the way out`);
+    }
+    continue;
+  }
+
   if (seen.count === 0) {
     fail(`${path}: no visible back control`);
     continue;
@@ -293,7 +306,9 @@ const dev = routes.filter((route) => route.dev);
 console.log(
   `Back control — ${routes.length} routes in the router (${shipped} in a release build), ${measured} opened in a browser`,
 );
-console.log(`  Home (${HOME}) expects none; the other ${shipped - 1} production routes expect exactly one`);
+console.log(
+  `  Home and the ${TAB_ROOTS.size} other tab roots expect none; the other ${shipped - 1 - TAB_ROOTS.size} production routes expect exactly one`,
+);
 console.log(
   dev.length === 0
     ? '  no developer-only routes'
@@ -301,7 +316,7 @@ console.log(
 );
 console.log(`  ${locales.length} locales carry an accessible name for it`);
 if (findings.length === 0) {
-  console.log('  Home draws none; every other route draws one, in the corner, at 44 px, with a name.');
+  console.log('  Home and the tab roots draw none; every other route draws one, in the corner, at 44 px, with a name.');
 } else {
   console.log(`\n  ${findings.length} problem(s):`);
   for (const finding of findings) console.log(`    ${finding}`);

@@ -1,9 +1,11 @@
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useLocation } from 'react-router-dom';
 
 import { useBackNavigation } from './backNavigation';
 import { ChevronLeftIcon, CloseIcon } from './icons';
 import { useIsDarkAppearance } from './appearance';
+import { drawsBackControl } from './routePolicy';
 import styles from './AppHeader.module.css';
 
 /** Intrinsic size of `brand/logo-lockup.png`, for the aspect ratio. */
@@ -54,6 +56,7 @@ export function AppHeader({
   const dark = useIsDarkAppearance();
   const { t } = useTranslation('common');
   const { goBack } = useBackNavigation();
+  const { pathname } = useLocation();
 
   /*
    * The chevron itself, so the branded header and the titled one draw the same
@@ -119,6 +122,24 @@ export function AppHeader({
             fetchPriority="high"
           />
         </h1>
+        {action ? <div className={styles.action}>{action}</div> : null}
+      </header>
+    );
+  }
+
+  /*
+   * A tab root: Letters, Words, Review, My Learning.
+   *
+   * No chevron — see `drawsBackControl` — and so no reason to centre the title
+   * between two side tracks, one of which would now be empty. The title takes
+   * the left edge instead, at heading size, on the same rule as the cards
+   * under it: the large-title header both platforms give a tab's first screen,
+   * and the one that tells a learner *this is a place*, not a step.
+   */
+  if (variant === 'title' && !onClose && !drawsBackControl(pathname)) {
+    return (
+      <header className={`${styles.header} ${styles.root} ${transparent ? styles.transparent : ''}`}>
+        <h1 className={styles.rootTitle}>{title}</h1>
         {action ? <div className={styles.action}>{action}</div> : null}
       </header>
     );

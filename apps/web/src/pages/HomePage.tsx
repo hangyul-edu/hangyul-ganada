@@ -413,6 +413,18 @@ export function HomePage() {
       */}
       <div className={styles.foot}>
         <QuoteOfTheSession />
+        {/*
+          The mascot ground (DESIGN_AUDIT §4), drawn only where there is
+          ground to stand on. On a phone the content fills, the band is a few
+          pixels and the mascot is not rendered; on a tall phone it stands at
+          the foot of the band under the quote instead of leaving the space
+          bare. Decorative: hidden from assistive technology.
+        */}
+        <div className={styles.ground} aria-hidden="true">
+          <span className={styles.groundMascot}>
+            <HangyulMascot mood="cheer" size={64} />
+          </span>
+        </div>
       </div>
     </div>
   );

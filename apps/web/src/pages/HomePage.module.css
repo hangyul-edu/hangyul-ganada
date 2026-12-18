@@ -48,8 +48,17 @@
  */
 .foot {
   display: flex;
-  /* The mascot stands on the bottom edge; the band above it is the ground. */
-  align-items: flex-end;
+  /*
+   * The quote follows the content; the ground is what lies *under* it.
+   *
+   * It stood on the bottom edge (`flex-end`), so on a tall phone the leftover
+   * height opened as a gap between the last card and the quote — 60 px at
+   * 390 × 844, over 150 px at 430 × 932 — and read as a page whose last card
+   * had come loose. Now the quote is a step below the cards on every phone and
+   * the slack is the band beneath it, fading into the tab bar.
+   */
+  flex-direction: column;
+  align-items: stretch;
   gap: var(--hg-space-3);
   /*
    * Grows into the leftover height rather than being pushed down by it.
@@ -62,12 +71,44 @@
    */
   flex: 1 0 auto;
   /* Extra room below, so the card sits *on* the band rather than on its edge. */
-  padding: var(--hg-space-5) var(--hg-space-4) var(--hg-space-6);
+  padding: var(--hg-space-1) var(--hg-space-5) var(--hg-space-6);
   background: var(--hg-gradient-ground);
 }
 
 .foot p {
   text-wrap: pretty;
+}
+
+/*
+ * What is left of the band under the quote, as a size container: the mascot
+ * appears only when that leftover is tall enough to hold it. A height query
+ * rather than a viewport media query, because what decides it is how much of
+ * *this* page the content used — a returning learner's home screen is taller
+ * than a new one's on the same phone.
+ *
+ * `container-type: size` makes the box ignore its contents when sizing, so the
+ * band grows to the leftover height and no further; the mascot can never add
+ * scroll to a page that would not otherwise have it.
+ */
+.ground {
+  flex: 1 1 0;
+  min-height: 0;
+  container-type: size;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.groundMascot {
+  display: none;
+  line-height: 0;
+}
+
+@container (min-height: 80px) {
+  .groundMascot {
+    display: block;
+    margin-inline-end: var(--hg-space-2);
+  }
 }
 
 /*
